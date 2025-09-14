@@ -1,0 +1,41 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+ul {
+    display: flex;
+    float: right;
+    
+    list-style: none;
+    padding-top: 20px;
+
+    
+}
+
+nav{
+    padding-top: 15px;
+}
+
+
+
+nav a{
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+
+
+form{
+    float: right;
+    
+    
+}
+
+section{
+    text-align: center;
+    padding-top: 20px;
+    
+}
+
+
